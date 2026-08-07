@@ -5,7 +5,7 @@
                 <div class="sidebar-brand-icon rotate-n-15">
                     <i class="fas fa-laugh-wink"></i>
                 </div>
-                <div class="sidebar-brand-text mx-3">Guestbook<sup>2</sup></div>
+                <div class="sidebar-brand-text mx-3">Guestbook<sup></sup></div>
             </a>
 
             <!-- Divider -->
@@ -13,25 +13,25 @@
 
             <!-- Nav Item - Dashboard -->
             <li class="nav-item active">
-                <a class="nav-link" href="">
+                <a class="nav-link" href="{{ route('admin.dashboard') }}">
                     <i class="fas fa-fw fa-tachometer-alt"></i>
                     <span>Dashboard</span>
                 </a>
             </li>
              <li class="nav-item active">
-                <a class="nav-link" href="">
+                <a class="nav-link" href="{{ route('admin.guest.index') }}">
                     <i class="fas fa-fw fa-users"></i>
                     <span>Guest List</span>
                 </a>
             </li>
              <li class="nav-item active">
-                <a class="nav-link" href="">
+                <a class="nav-link" href="{{ route('admin.employee.index') }}">
                     <i class="fas fa-fw fa-user-check"></i>
                     <span>Employees</span>
                 </a>
             </li>
              <li class="nav-item active">
-                <a class="nav-link" href="">
+                <a class="nav-link" href="{{ route('admin.admin.index') }}">
                     <i class="fas fa-fw fa-user"></i>
                     <span>Admin</span>
                 </a>
