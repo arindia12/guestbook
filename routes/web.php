@@ -3,9 +3,8 @@
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', function () {
-    return 'Form Guestbook';
-});
+Route::get('/', [App\Http\Controllers\HomeController::class, 'index'])->name('home');
+Route::post('/', [App\Http\Controllers\HomeController::class, 'store'])->name('guest.store');
 
 Auth::routes([
     'register' =>false,
@@ -21,8 +20,8 @@ Route::group([
     'as' => 'admin.',
     'middleware' => ['auth'],
 ], function () {
-    Route::get ('/', [App\Http\Controllers\HomeController::class, 'index'])->name('');
-    Route::get ('/dashboard', [App\Http\Controllers\HomeController::class, 'index'])->name('dashboard');
+    Route::get('/', [App\Http\Controllers\HomeController::class, 'dashboard'])->name('');
+    Route::get('/dashboard', [App\Http\Controllers\HomeController::class, 'dashboard'])->name('dashboard');
 
    // Route for Profile Page
    Route::get ('/profile', [App\Http\Controllers\ProfileController::class, 'index'])->name('profile');
